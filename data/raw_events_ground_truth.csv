@@ -1,0 +1,863 @@
+event_id,journey_id,is_first_touch,fta_channel,fta_channel_group,days_since_first_touch,within_lead_window,within_tour_window
+evt_0000001,u0001_J1,1,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000002,u0001_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000003,u0001_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000004,u0001_J1,0,Paid Search - Non-Brand,Paid Search,35,0,1
+evt_0000005,u0001_J1,0,Paid Search - Non-Brand,Paid Search,35,0,1
+evt_0000006,u0001_J1,0,Paid Search - Non-Brand,Paid Search,35,0,1
+evt_0000007,u0001_J1,0,Paid Search - Non-Brand,Paid Search,63,0,0
+evt_0000008,u0001_J1,0,Paid Search - Non-Brand,Paid Search,63,0,0
+evt_0000009,u0002_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000010,u0002_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000011,u0002_J1,0,ILS - Apartments.com,ILS,17,1,1
+evt_0000012,u0002_J1,0,ILS - Apartments.com,ILS,17,1,1
+evt_0000013,u0003_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000014,u0003_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000015,u0003_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000016,u0003_J1,0,Paid Social - Meta,Paid Social,6,1,1
+evt_0000017,u0003_J1,0,Paid Social - Meta,Paid Social,10,1,1
+evt_0000018,u0003_J1,0,Paid Social - Meta,Paid Social,14,1,1
+evt_0000019,u0003_J1,0,Paid Social - Meta,Paid Social,24,1,1
+evt_0000020,u0003_J1,0,Paid Social - Meta,Paid Social,24,1,1
+evt_0000021,u0003_J1,0,Paid Social - Meta,Paid Social,48,0,1
+evt_0000022,u0003_J1,0,Paid Social - Meta,Paid Social,48,0,1
+evt_0000023,u0004_J1,1,Organic Search,Organic,0,1,1
+evt_0000024,u0004_J1,0,Organic Search,Organic,0,1,1
+evt_0000025,u0004_J1,0,Organic Search,Organic,30,1,1
+evt_0000026,u0004_J1,0,Organic Search,Organic,30,1,1
+evt_0000027,u0004_J1,0,Organic Search,Organic,47,0,1
+evt_0000028,u0004_J1,0,Organic Search,Organic,47,0,1
+evt_0000029,u0004_J1,0,Organic Search,Organic,47,0,1
+evt_0000030,u0004_J1,0,Organic Search,Organic,63,0,0
+evt_0000031,u0004_J1,0,Organic Search,Organic,63,0,0
+evt_0000032,u0004_J1,0,Organic Search,Organic,63,0,0
+evt_0000033,u0005_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000034,u0005_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000035,u0005_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000036,u0006_J1,1,Organic Search,Organic,0,1,1
+evt_0000037,u0006_J1,0,Organic Search,Organic,0,1,1
+evt_0000038,u0006_J1,0,Organic Search,Organic,0,1,1
+evt_0000039,u0006_J2,1,Organic Search,Organic,0,1,1
+evt_0000040,u0006_J2,0,Organic Search,Organic,0,1,1
+evt_0000041,u0006_J2,0,Organic Search,Organic,6,1,1
+evt_0000042,u0006_J2,0,Organic Search,Organic,6,1,1
+evt_0000043,u0006_J2,0,Organic Search,Organic,38,0,1
+evt_0000044,u0006_J2,0,Organic Search,Organic,38,0,1
+evt_0000045,u0006_J2,0,Organic Search,Organic,73,0,0
+evt_0000046,u0006_J2,0,Organic Search,Organic,73,0,0
+evt_0000047,u0007_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000048,u0007_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000049,u0007_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000050,u0008_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000051,u0008_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000052,u0008_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000053,u0008_J1,0,Paid Social - Meta,Paid Social,13,1,1
+evt_0000054,u0008_J1,0,Paid Social - Meta,Paid Social,27,1,1
+evt_0000055,u0008_J1,0,Paid Social - Meta,Paid Social,27,1,1
+evt_0000056,u0008_J1,0,Paid Social - Meta,Paid Social,27,1,1
+evt_0000057,u0008_J1,0,Paid Social - Meta,Paid Social,29,1,1
+evt_0000058,u0008_J1,0,Paid Social - Meta,Paid Social,32,0,1
+evt_0000059,u0008_J1,0,Paid Social - Meta,Paid Social,34,0,1
+evt_0000060,u0008_J1,0,Paid Social - Meta,Paid Social,34,0,1
+evt_0000061,u0008_J1,0,Paid Social - Meta,Paid Social,38,0,1
+evt_0000062,u0008_J1,0,Paid Social - Meta,Paid Social,62,0,0
+evt_0000063,u0008_J1,0,Paid Social - Meta,Paid Social,62,0,0
+evt_0000064,u0009_J1,1,Organic Search,Organic,0,1,1
+evt_0000065,u0009_J1,0,Organic Search,Organic,0,1,1
+evt_0000066,u0009_J1,0,Organic Search,Organic,0,1,1
+evt_0000067,u0009_J1,0,Organic Search,Organic,4,1,1
+evt_0000068,u0009_J1,0,Organic Search,Organic,4,1,1
+evt_0000069,u0009_J1,0,Organic Search,Organic,29,1,1
+evt_0000070,u0009_J1,0,Organic Search,Organic,29,1,1
+evt_0000071,u0009_J1,0,Organic Search,Organic,29,1,1
+evt_0000072,u0009_J1,0,Organic Search,Organic,54,0,1
+evt_0000073,u0009_J1,0,Organic Search,Organic,54,0,1
+evt_0000074,u0009_J2,1,Organic Search,Organic,0,1,1
+evt_0000075,u0009_J2,0,Organic Search,Organic,0,1,1
+evt_0000076,u0009_J2,0,Organic Search,Organic,0,1,1
+evt_0000077,u0010_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000078,u0010_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000079,u0010_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000080,u0010_J1,0,ILS - Zillow Rentals,ILS,9,1,1
+evt_0000081,u0010_J1,0,ILS - Zillow Rentals,ILS,9,1,1
+evt_0000082,u0011_J1,1,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000083,u0011_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000084,u0011_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000085,u0011_J1,0,Paid Search - Non-Brand,Paid Search,19,1,1
+evt_0000086,u0012_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000087,u0012_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000088,u0012_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000089,u0012_J1,0,Paid Social - Meta,Paid Social,17,1,1
+evt_0000090,u0012_J1,0,Paid Social - Meta,Paid Social,17,1,1
+evt_0000091,u0012_J1,0,Paid Social - Meta,Paid Social,17,1,1
+evt_0000092,u0012_J1,0,Paid Social - Meta,Paid Social,46,0,1
+evt_0000093,u0012_J1,0,Paid Social - Meta,Paid Social,46,0,1
+evt_0000094,u0012_J1,0,Paid Social - Meta,Paid Social,46,0,1
+evt_0000095,u0013_J1,1,Email - Nurture,Email,0,1,1
+evt_0000096,u0013_J1,0,Email - Nurture,Email,0,1,1
+evt_0000097,u0013_J1,0,Email - Nurture,Email,0,1,1
+evt_0000098,u0013_J1,0,Email - Nurture,Email,2,1,1
+evt_0000099,u0013_J1,0,Email - Nurture,Email,2,1,1
+evt_0000100,u0013_J1,0,Email - Nurture,Email,2,1,1
+evt_0000101,u0013_J1,0,Email - Nurture,Email,21,1,1
+evt_0000102,u0013_J1,0,Email - Nurture,Email,24,1,1
+evt_0000103,u0013_J1,0,Email - Nurture,Email,24,1,1
+evt_0000104,u0013_J1,0,Email - Nurture,Email,31,0,1
+evt_0000105,u0013_J1,0,Email - Nurture,Email,34,0,1
+evt_0000106,u0013_J1,0,Email - Nurture,Email,52,0,1
+evt_0000107,u0013_J1,0,Email - Nurture,Email,52,0,1
+evt_0000108,u0014_J1,1,ILS - Apartment List,ILS,0,1,1
+evt_0000109,u0014_J1,0,ILS - Apartment List,ILS,0,1,1
+evt_0000110,u0014_J1,0,ILS - Apartment List,ILS,19,1,1
+evt_0000111,u0014_J1,0,ILS - Apartment List,ILS,21,1,1
+evt_0000112,u0014_J1,0,ILS - Apartment List,ILS,21,1,1
+evt_0000113,u0014_J1,0,ILS - Apartment List,ILS,21,1,1
+evt_0000114,u0014_J2,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000115,u0014_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000116,u0014_J2,0,ILS - Apartments.com,ILS,20,1,1
+evt_0000117,u0014_J2,0,ILS - Apartments.com,ILS,20,1,1
+evt_0000118,u0014_J2,0,ILS - Apartments.com,ILS,40,0,1
+evt_0000119,u0014_J2,0,ILS - Apartments.com,ILS,40,0,1
+evt_0000120,u0014_J2,0,ILS - Apartments.com,ILS,40,0,1
+evt_0000121,u0015_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000122,u0015_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000123,u0015_J1,0,ILS - Apartments.com,ILS,11,1,1
+evt_0000124,u0015_J1,0,ILS - Apartments.com,ILS,11,1,1
+evt_0000125,u0015_J1,0,ILS - Apartments.com,ILS,11,1,1
+evt_0000126,u0015_J1,0,ILS - Apartments.com,ILS,17,1,1
+evt_0000127,u0015_J1,0,ILS - Apartments.com,ILS,17,1,1
+evt_0000128,u0015_J1,0,ILS - Apartments.com,ILS,51,0,1
+evt_0000129,u0015_J1,0,ILS - Apartments.com,ILS,51,0,1
+evt_0000130,u0015_J1,0,ILS - Apartments.com,ILS,51,0,1
+evt_0000131,u0016_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000132,u0016_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000133,u0016_J1,0,Paid Social - Meta,Paid Social,34,0,1
+evt_0000134,u0016_J1,0,Paid Social - Meta,Paid Social,34,0,1
+evt_0000135,u0016_J1,0,Paid Social - Meta,Paid Social,38,0,1
+evt_0000136,u0016_J1,0,Paid Social - Meta,Paid Social,38,0,1
+evt_0000137,u0016_J1,0,Paid Social - Meta,Paid Social,54,0,1
+evt_0000138,u0016_J1,0,Paid Social - Meta,Paid Social,54,0,1
+evt_0000139,u0016_J1,0,Paid Social - Meta,Paid Social,54,0,1
+evt_0000140,u0017_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000141,u0017_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000142,u0017_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000143,u0017_J1,0,Paid Social - Meta,Paid Social,10,1,1
+evt_0000144,u0017_J2,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000145,u0017_J2,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000146,u0017_J2,0,Paid Social - Meta,Paid Social,4,1,1
+evt_0000147,u0017_J2,0,Paid Social - Meta,Paid Social,4,1,1
+evt_0000148,u0017_J2,0,Paid Social - Meta,Paid Social,4,1,1
+evt_0000149,u0018_J1,1,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000150,u0018_J1,0,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000151,u0018_J1,0,Paid Social - TikTok,Paid Social,2,1,1
+evt_0000152,u0018_J1,0,Paid Social - TikTok,Paid Social,2,1,1
+evt_0000153,u0018_J2,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000154,u0018_J2,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000155,u0018_J2,0,Paid Social - Meta,Paid Social,28,1,1
+evt_0000156,u0018_J2,0,Paid Social - Meta,Paid Social,30,1,1
+evt_0000157,u0018_J2,0,Paid Social - Meta,Paid Social,30,1,1
+evt_0000158,u0018_J2,0,Paid Social - Meta,Paid Social,38,0,1
+evt_0000159,u0018_J2,0,Paid Social - Meta,Paid Social,44,0,1
+evt_0000160,u0018_J2,0,Paid Social - Meta,Paid Social,52,0,1
+evt_0000161,u0018_J2,0,Paid Social - Meta,Paid Social,52,0,1
+evt_0000162,u0019_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000163,u0019_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000164,u0019_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000165,u0019_J1,0,Paid Search - Brand,Paid Search,8,1,1
+evt_0000166,u0019_J1,0,Paid Search - Brand,Paid Search,8,1,1
+evt_0000167,u0019_J1,0,Paid Search - Brand,Paid Search,8,1,1
+evt_0000168,u0019_J1,0,Paid Search - Brand,Paid Search,14,1,1
+evt_0000169,u0019_J1,0,Paid Search - Brand,Paid Search,19,1,1
+evt_0000170,u0019_J1,0,Paid Search - Brand,Paid Search,19,1,1
+evt_0000171,u0019_J1,0,Paid Search - Brand,Paid Search,19,1,1
+evt_0000172,u0019_J1,0,Paid Search - Brand,Paid Search,19,1,1
+evt_0000173,u0019_J1,0,Paid Search - Brand,Paid Search,22,1,1
+evt_0000174,u0019_J1,0,Paid Search - Brand,Paid Search,27,1,1
+evt_0000175,u0019_J1,0,Paid Search - Brand,Paid Search,27,1,1
+evt_0000176,u0020_J1,1,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000177,u0020_J1,0,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000178,u0020_J1,0,Paid Social - TikTok,Paid Social,18,1,1
+evt_0000179,u0020_J1,0,Paid Social - TikTok,Paid Social,18,1,1
+evt_0000180,u0020_J1,0,Paid Social - TikTok,Paid Social,18,1,1
+evt_0000181,u0020_J1,0,Paid Social - TikTok,Paid Social,27,1,1
+evt_0000182,u0020_J1,0,Paid Social - TikTok,Paid Social,31,0,1
+evt_0000183,u0020_J2,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000184,u0020_J2,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000185,u0020_J2,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000186,u0020_J2,0,ILS - Zillow Rentals,ILS,18,1,1
+evt_0000187,u0020_J2,0,ILS - Zillow Rentals,ILS,18,1,1
+evt_0000188,u0020_J2,0,ILS - Zillow Rentals,ILS,19,1,1
+evt_0000189,u0020_J2,0,ILS - Zillow Rentals,ILS,19,1,1
+evt_0000190,u0020_J2,0,ILS - Zillow Rentals,ILS,19,1,1
+evt_0000191,u0021_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000192,u0021_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000193,u0021_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000194,u0021_J1,0,ILS - Zillow Rentals,ILS,17,1,1
+evt_0000195,u0021_J1,0,ILS - Zillow Rentals,ILS,20,1,1
+evt_0000196,u0021_J1,0,ILS - Zillow Rentals,ILS,20,1,1
+evt_0000197,u0021_J1,0,ILS - Zillow Rentals,ILS,20,1,1
+evt_0000198,u0021_J1,0,ILS - Zillow Rentals,ILS,25,1,1
+evt_0000199,u0021_J1,0,ILS - Zillow Rentals,ILS,34,0,1
+evt_0000200,u0021_J1,0,ILS - Zillow Rentals,ILS,35,0,1
+evt_0000201,u0021_J1,0,ILS - Zillow Rentals,ILS,35,0,1
+evt_0000202,u0021_J1,0,ILS - Zillow Rentals,ILS,35,0,1
+evt_0000203,u0021_J1,0,ILS - Zillow Rentals,ILS,38,0,1
+evt_0000204,u0021_J1,0,ILS - Zillow Rentals,ILS,40,0,1
+evt_0000205,u0021_J1,0,ILS - Zillow Rentals,ILS,48,0,1
+evt_0000206,u0021_J1,0,ILS - Zillow Rentals,ILS,48,0,1
+evt_0000207,u0021_J1,0,ILS - Zillow Rentals,ILS,48,0,1
+evt_0000208,u0021_J1,0,ILS - Zillow Rentals,ILS,56,0,1
+evt_0000209,u0021_J1,0,ILS - Zillow Rentals,ILS,56,0,1
+evt_0000210,u0021_J1,0,ILS - Zillow Rentals,ILS,56,0,1
+evt_0000211,u0022_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000212,u0022_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000213,u0022_J1,0,Paid Social - Meta,Paid Social,16,1,1
+evt_0000214,u0022_J1,0,Paid Social - Meta,Paid Social,22,1,1
+evt_0000215,u0022_J1,0,Paid Social - Meta,Paid Social,27,1,1
+evt_0000216,u0022_J1,0,Paid Social - Meta,Paid Social,27,1,1
+evt_0000217,u0022_J1,0,Paid Social - Meta,Paid Social,27,1,1
+evt_0000218,u0022_J1,0,Paid Social - Meta,Paid Social,28,1,1
+evt_0000219,u0022_J1,0,Paid Social - Meta,Paid Social,42,0,1
+evt_0000220,u0022_J1,0,Paid Social - Meta,Paid Social,42,0,1
+evt_0000221,u0022_J1,0,Paid Social - Meta,Paid Social,42,0,1
+evt_0000222,u0022_J1,0,Paid Social - Meta,Paid Social,77,0,0
+evt_0000223,u0022_J1,0,Paid Social - Meta,Paid Social,77,0,0
+evt_0000224,u0022_J1,0,Paid Social - Meta,Paid Social,77,0,0
+evt_0000225,u0023_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000226,u0023_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000227,u0023_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000228,u0023_J1,0,Paid Social - Meta,Paid Social,4,1,1
+evt_0000229,u0023_J1,0,Paid Social - Meta,Paid Social,13,1,1
+evt_0000230,u0023_J1,0,Paid Social - Meta,Paid Social,13,1,1
+evt_0000231,u0023_J1,0,Paid Social - Meta,Paid Social,13,1,1
+evt_0000232,u0023_J1,0,Paid Social - Meta,Paid Social,21,1,1
+evt_0000233,u0023_J1,0,Paid Social - Meta,Paid Social,21,1,1
+evt_0000234,u0023_J1,0,Paid Social - Meta,Paid Social,21,1,1
+evt_0000235,u0023_J1,0,Paid Social - Meta,Paid Social,37,0,1
+evt_0000236,u0023_J1,0,Paid Social - Meta,Paid Social,37,0,1
+evt_0000237,u0023_J1,0,Paid Social - Meta,Paid Social,37,0,1
+evt_0000238,u0023_J2,1,ILS - Apartment List,ILS,0,1,1
+evt_0000239,u0023_J2,0,ILS - Apartment List,ILS,0,1,1
+evt_0000240,u0023_J2,0,ILS - Apartment List,ILS,31,0,1
+evt_0000241,u0023_J2,0,ILS - Apartment List,ILS,31,0,1
+evt_0000242,u0023_J2,0,ILS - Apartment List,ILS,31,0,1
+evt_0000243,u0023_J2,0,ILS - Apartment List,ILS,60,0,1
+evt_0000244,u0023_J2,0,ILS - Apartment List,ILS,60,0,1
+evt_0000245,u0023_J2,0,ILS - Apartment List,ILS,60,0,1
+evt_0000246,u0024_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000247,u0024_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000248,u0024_J2,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000249,u0024_J2,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000250,u0024_J2,0,ILS - Zillow Rentals,ILS,29,1,1
+evt_0000251,u0024_J2,0,ILS - Zillow Rentals,ILS,29,1,1
+evt_0000252,u0024_J2,0,ILS - Zillow Rentals,ILS,29,1,1
+evt_0000253,u0024_J2,0,ILS - Zillow Rentals,ILS,33,0,1
+evt_0000254,u0024_J2,0,ILS - Zillow Rentals,ILS,33,0,1
+evt_0000255,u0025_J1,1,Referral - Resident,Referral,0,1,1
+evt_0000256,u0025_J1,0,Referral - Resident,Referral,0,1,1
+evt_0000257,u0025_J1,0,Referral - Resident,Referral,6,1,1
+evt_0000258,u0025_J1,0,Referral - Resident,Referral,24,1,1
+evt_0000259,u0025_J1,0,Referral - Resident,Referral,27,1,1
+evt_0000260,u0025_J1,0,Referral - Resident,Referral,31,0,1
+evt_0000261,u0025_J1,0,Referral - Resident,Referral,31,0,1
+evt_0000262,u0025_J1,0,Referral - Resident,Referral,33,0,1
+evt_0000263,u0025_J1,0,Referral - Resident,Referral,47,0,1
+evt_0000264,u0025_J1,0,Referral - Resident,Referral,47,0,1
+evt_0000265,u0025_J1,0,Referral - Resident,Referral,47,0,1
+evt_0000266,u0025_J1,0,Referral - Resident,Referral,57,0,1
+evt_0000267,u0025_J1,0,Referral - Resident,Referral,57,0,1
+evt_0000268,u0026_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000269,u0026_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000270,u0026_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000271,u0026_J1,0,ILS - Apartments.com,ILS,10,1,1
+evt_0000272,u0026_J1,0,ILS - Apartments.com,ILS,10,1,1
+evt_0000273,u0026_J1,0,ILS - Apartments.com,ILS,10,1,1
+evt_0000274,u0026_J1,0,ILS - Apartments.com,ILS,13,1,1
+evt_0000275,u0026_J1,0,ILS - Apartments.com,ILS,13,1,1
+evt_0000276,u0026_J1,0,ILS - Apartments.com,ILS,26,1,1
+evt_0000277,u0026_J1,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000278,u0026_J1,0,ILS - Apartments.com,ILS,37,0,1
+evt_0000279,u0026_J1,0,ILS - Apartments.com,ILS,46,0,1
+evt_0000280,u0026_J1,0,ILS - Apartments.com,ILS,46,0,1
+evt_0000281,u0027_J1,1,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000282,u0027_J1,0,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000283,u0027_J1,0,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000284,u0027_J1,0,Paid Social - TikTok,Paid Social,5,1,1
+evt_0000285,u0028_J1,1,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000286,u0028_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000287,u0028_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000288,u0028_J1,0,Paid Search - Non-Brand,Paid Search,25,1,1
+evt_0000289,u0028_J1,0,Paid Search - Non-Brand,Paid Search,25,1,1
+evt_0000290,u0028_J1,0,Paid Search - Non-Brand,Paid Search,41,0,1
+evt_0000291,u0028_J1,0,Paid Search - Non-Brand,Paid Search,41,0,1
+evt_0000292,u0028_J1,0,Paid Search - Non-Brand,Paid Search,41,0,1
+evt_0000293,u0029_J1,1,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000294,u0029_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000295,u0029_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000296,u0029_J1,0,Paid Search - Non-Brand,Paid Search,23,1,1
+evt_0000297,u0029_J1,0,Paid Search - Non-Brand,Paid Search,23,1,1
+evt_0000298,u0029_J1,0,Paid Search - Non-Brand,Paid Search,42,0,1
+evt_0000299,u0029_J1,0,Paid Search - Non-Brand,Paid Search,42,0,1
+evt_0000300,u0029_J1,0,Paid Search - Non-Brand,Paid Search,42,0,1
+evt_0000301,u0029_J1,0,Paid Search - Non-Brand,Paid Search,61,0,0
+evt_0000302,u0029_J1,0,Paid Search - Non-Brand,Paid Search,61,0,0
+evt_0000303,u0029_J1,0,Paid Search - Non-Brand,Paid Search,61,0,0
+evt_0000304,u0029_J1,0,Paid Search - Non-Brand,Paid Search,88,0,0
+evt_0000305,u0029_J1,0,Paid Search - Non-Brand,Paid Search,88,0,0
+evt_0000306,u0029_J1,0,Paid Search - Non-Brand,Paid Search,88,0,0
+evt_0000307,u0029_J1,0,Paid Search - Non-Brand,Paid Search,97,0,0
+evt_0000308,u0029_J1,0,Paid Search - Non-Brand,Paid Search,100,0,0
+evt_0000309,u0029_J1,0,Paid Search - Non-Brand,Paid Search,110,0,0
+evt_0000310,u0030_J1,1,Referral - Resident,Referral,0,1,1
+evt_0000311,u0030_J1,0,Referral - Resident,Referral,0,1,1
+evt_0000312,u0030_J2,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000313,u0030_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000314,u0031_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000315,u0031_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000316,u0032_J1,1,Email - Nurture,Email,0,1,1
+evt_0000317,u0032_J1,0,Email - Nurture,Email,0,1,1
+evt_0000318,u0032_J1,0,Email - Nurture,Email,0,1,1
+evt_0000319,u0032_J1,0,Email - Nurture,Email,20,1,1
+evt_0000320,u0032_J1,0,Email - Nurture,Email,35,0,1
+evt_0000321,u0032_J1,0,Email - Nurture,Email,35,0,1
+evt_0000322,u0032_J1,0,Email - Nurture,Email,37,0,1
+evt_0000323,u0032_J1,0,Email - Nurture,Email,45,0,1
+evt_0000324,u0032_J1,0,Email - Nurture,Email,45,0,1
+evt_0000325,u0032_J1,0,Email - Nurture,Email,45,0,1
+evt_0000326,u0032_J1,0,Email - Nurture,Email,45,0,1
+evt_0000327,u0033_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000328,u0033_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000329,u0033_J1,0,Paid Social - Meta,Paid Social,5,1,1
+evt_0000330,u0033_J1,0,Paid Social - Meta,Paid Social,5,1,1
+evt_0000331,u0033_J1,0,Paid Social - Meta,Paid Social,17,1,1
+evt_0000332,u0033_J1,0,Paid Social - Meta,Paid Social,79,0,0
+evt_0000333,u0033_J2,1,Email - Nurture,Email,0,1,1
+evt_0000334,u0033_J2,0,Email - Nurture,Email,0,1,1
+evt_0000335,u0033_J2,0,Email - Nurture,Email,0,1,1
+evt_0000336,u0033_J2,0,Email - Nurture,Email,9,1,1
+evt_0000337,u0033_J2,0,Email - Nurture,Email,9,1,1
+evt_0000338,u0033_J2,0,Email - Nurture,Email,32,0,1
+evt_0000339,u0033_J2,0,Email - Nurture,Email,32,0,1
+evt_0000340,u0033_J2,0,Email - Nurture,Email,32,0,1
+evt_0000341,u0033_J2,0,Email - Nurture,Email,48,0,1
+evt_0000342,u0033_J2,0,Email - Nurture,Email,48,0,1
+evt_0000343,u0033_J2,0,Email - Nurture,Email,48,0,1
+evt_0000344,u0033_J3,1,Email - Nurture,Email,0,1,1
+evt_0000345,u0033_J3,0,Email - Nurture,Email,0,1,1
+evt_0000346,u0033_J3,0,Email - Nurture,Email,0,1,1
+evt_0000347,u0033_J3,0,Email - Nurture,Email,28,1,1
+evt_0000348,u0033_J3,0,Email - Nurture,Email,29,1,1
+evt_0000349,u0033_J3,0,Email - Nurture,Email,29,1,1
+evt_0000350,u0034_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000351,u0034_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000352,u0034_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000353,u0034_J1,0,ILS - Apartments.com,ILS,13,1,1
+evt_0000354,u0034_J1,0,ILS - Apartments.com,ILS,14,1,1
+evt_0000355,u0034_J1,0,ILS - Apartments.com,ILS,14,1,1
+evt_0000356,u0034_J1,0,ILS - Apartments.com,ILS,14,1,1
+evt_0000357,u0034_J1,0,ILS - Apartments.com,ILS,43,0,1
+evt_0000358,u0034_J1,0,ILS - Apartments.com,ILS,43,0,1
+evt_0000359,u0034_J1,0,ILS - Apartments.com,ILS,43,0,1
+evt_0000360,u0035_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000361,u0035_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000362,u0035_J1,0,Paid Search - Brand,Paid Search,28,1,1
+evt_0000363,u0035_J1,0,Paid Search - Brand,Paid Search,28,1,1
+evt_0000364,u0036_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000365,u0036_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000366,u0036_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000367,u0036_J1,0,ILS - Apartments.com,ILS,2,1,1
+evt_0000368,u0036_J1,0,ILS - Apartments.com,ILS,2,1,1
+evt_0000369,u0036_J1,0,ILS - Apartments.com,ILS,2,1,1
+evt_0000370,u0036_J2,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000371,u0036_J2,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000372,u0036_J2,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000373,u0036_J2,0,Paid Social - Meta,Paid Social,23,1,1
+evt_0000374,u0037_J1,1,Referral - Resident,Referral,0,1,1
+evt_0000375,u0037_J1,0,Referral - Resident,Referral,0,1,1
+evt_0000376,u0037_J1,0,Referral - Resident,Referral,0,1,1
+evt_0000377,u0037_J1,0,Referral - Resident,Referral,4,1,1
+evt_0000378,u0037_J1,0,Referral - Resident,Referral,4,1,1
+evt_0000379,u0037_J1,0,Referral - Resident,Referral,4,1,1
+evt_0000380,u0037_J1,0,Referral - Resident,Referral,10,1,1
+evt_0000381,u0037_J1,0,Referral - Resident,Referral,10,1,1
+evt_0000382,u0037_J1,0,Referral - Resident,Referral,10,1,1
+evt_0000383,u0038_J1,1,Display - Retargeting,Display,0,1,1
+evt_0000384,u0038_J1,0,Display - Retargeting,Display,0,1,1
+evt_0000385,u0038_J1,0,Display - Retargeting,Display,0,1,1
+evt_0000386,u0039_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000387,u0039_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000388,u0039_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000389,u0039_J1,0,ILS - Apartments.com,ILS,21,1,1
+evt_0000390,u0039_J1,0,ILS - Apartments.com,ILS,21,1,1
+evt_0000391,u0039_J1,0,ILS - Apartments.com,ILS,21,1,1
+evt_0000392,u0039_J1,0,ILS - Apartments.com,ILS,49,0,1
+evt_0000393,u0039_J1,0,ILS - Apartments.com,ILS,49,0,1
+evt_0000394,u0039_J1,0,ILS - Apartments.com,ILS,49,0,1
+evt_0000395,u0039_J1,0,ILS - Apartments.com,ILS,76,0,0
+evt_0000396,u0039_J1,0,ILS - Apartments.com,ILS,76,0,0
+evt_0000397,u0039_J1,0,ILS - Apartments.com,ILS,103,0,0
+evt_0000398,u0039_J1,0,ILS - Apartments.com,ILS,103,0,0
+evt_0000399,u0040_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000400,u0040_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000401,u0040_J1,0,Paid Search - Brand,Paid Search,5,1,1
+evt_0000402,u0040_J1,0,Paid Search - Brand,Paid Search,5,1,1
+evt_0000403,u0040_J1,0,Paid Search - Brand,Paid Search,5,1,1
+evt_0000404,u0040_J1,0,Paid Search - Brand,Paid Search,24,1,1
+evt_0000405,u0040_J1,0,Paid Search - Brand,Paid Search,37,0,1
+evt_0000406,u0040_J1,0,Paid Search - Brand,Paid Search,37,0,1
+evt_0000407,u0041_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000408,u0041_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000409,u0041_J1,0,ILS - Zillow Rentals,ILS,6,1,1
+evt_0000410,u0041_J1,0,ILS - Zillow Rentals,ILS,6,1,1
+evt_0000411,u0041_J1,0,ILS - Zillow Rentals,ILS,39,0,1
+evt_0000412,u0041_J1,0,ILS - Zillow Rentals,ILS,39,0,1
+evt_0000413,u0041_J1,0,ILS - Zillow Rentals,ILS,39,0,1
+evt_0000414,u0041_J1,0,ILS - Zillow Rentals,ILS,70,0,0
+evt_0000415,u0041_J1,0,ILS - Zillow Rentals,ILS,70,0,0
+evt_0000416,u0041_J1,0,ILS - Zillow Rentals,ILS,70,0,0
+evt_0000417,u0042_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000418,u0042_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000419,u0042_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000420,u0042_J1,0,ILS - Apartments.com,ILS,17,1,1
+evt_0000421,u0042_J1,0,ILS - Apartments.com,ILS,22,1,1
+evt_0000422,u0042_J1,0,ILS - Apartments.com,ILS,22,1,1
+evt_0000423,u0042_J1,0,ILS - Apartments.com,ILS,22,1,1
+evt_0000424,u0042_J1,0,ILS - Apartments.com,ILS,44,0,1
+evt_0000425,u0042_J1,0,ILS - Apartments.com,ILS,44,0,1
+evt_0000426,u0042_J1,0,ILS - Apartments.com,ILS,70,0,0
+evt_0000427,u0043_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000428,u0043_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000429,u0043_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000430,u0043_J1,0,ILS - Apartments.com,ILS,9,1,1
+evt_0000431,u0043_J1,0,ILS - Apartments.com,ILS,9,1,1
+evt_0000432,u0043_J1,0,ILS - Apartments.com,ILS,9,1,1
+evt_0000433,u0043_J1,0,ILS - Apartments.com,ILS,14,1,1
+evt_0000434,u0043_J1,0,ILS - Apartments.com,ILS,14,1,1
+evt_0000435,u0043_J1,0,ILS - Apartments.com,ILS,14,1,1
+evt_0000436,u0043_J1,0,ILS - Apartments.com,ILS,21,1,1
+evt_0000437,u0043_J1,0,ILS - Apartments.com,ILS,21,1,1
+evt_0000438,u0043_J1,0,ILS - Apartments.com,ILS,21,1,1
+evt_0000439,u0043_J1,0,ILS - Apartments.com,ILS,24,1,1
+evt_0000440,u0043_J1,0,ILS - Apartments.com,ILS,42,0,1
+evt_0000441,u0043_J1,0,ILS - Apartments.com,ILS,49,0,1
+evt_0000442,u0043_J1,0,ILS - Apartments.com,ILS,51,0,1
+evt_0000443,u0044_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000444,u0044_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000445,u0044_J2,1,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000446,u0044_J2,0,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000447,u0045_J1,1,Organic Search,Organic,0,1,1
+evt_0000448,u0045_J1,0,Organic Search,Organic,0,1,1
+evt_0000449,u0045_J1,0,Organic Search,Organic,0,1,1
+evt_0000450,u0045_J1,0,Organic Search,Organic,16,1,1
+evt_0000451,u0045_J1,0,Organic Search,Organic,16,1,1
+evt_0000452,u0045_J1,0,Organic Search,Organic,16,1,1
+evt_0000453,u0045_J2,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000454,u0045_J2,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000455,u0045_J2,0,Paid Social - Meta,Paid Social,2,1,1
+evt_0000456,u0045_J2,0,Paid Social - Meta,Paid Social,2,1,1
+evt_0000457,u0045_J2,0,Paid Social - Meta,Paid Social,2,1,1
+evt_0000458,u0046_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000459,u0046_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000460,u0046_J1,0,ILS - Zillow Rentals,ILS,23,1,1
+evt_0000461,u0046_J1,0,ILS - Zillow Rentals,ILS,23,1,1
+evt_0000462,u0047_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000463,u0047_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000464,u0047_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000465,u0047_J1,0,Paid Search - Brand,Paid Search,17,1,1
+evt_0000466,u0047_J1,0,Paid Search - Brand,Paid Search,17,1,1
+evt_0000467,u0047_J1,0,Paid Search - Brand,Paid Search,19,1,1
+evt_0000468,u0047_J1,0,Paid Search - Brand,Paid Search,19,1,1
+evt_0000469,u0047_J1,0,Paid Search - Brand,Paid Search,19,1,1
+evt_0000470,u0047_J1,0,Paid Search - Brand,Paid Search,21,1,1
+evt_0000471,u0047_J1,0,Paid Search - Brand,Paid Search,24,1,1
+evt_0000472,u0047_J1,0,Paid Search - Brand,Paid Search,24,1,1
+evt_0000473,u0047_J1,0,Paid Search - Brand,Paid Search,41,0,1
+evt_0000474,u0047_J1,0,Paid Search - Brand,Paid Search,41,0,1
+evt_0000475,u0048_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000476,u0048_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000477,u0048_J1,0,Paid Social - Meta,Paid Social,10,1,1
+evt_0000478,u0048_J1,0,Paid Social - Meta,Paid Social,26,1,1
+evt_0000479,u0048_J1,0,Paid Social - Meta,Paid Social,26,1,1
+evt_0000480,u0048_J1,0,Paid Social - Meta,Paid Social,26,1,1
+evt_0000481,u0048_J1,0,Paid Social - Meta,Paid Social,55,0,1
+evt_0000482,u0048_J1,0,Paid Social - Meta,Paid Social,55,0,1
+evt_0000483,u0048_J1,0,Paid Social - Meta,Paid Social,55,0,1
+evt_0000484,u0048_J1,0,Paid Social - Meta,Paid Social,76,0,0
+evt_0000485,u0048_J1,0,Paid Social - Meta,Paid Social,83,0,0
+evt_0000486,u0049_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000487,u0049_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000488,u0049_J1,0,Paid Search - Brand,Paid Search,4,1,1
+evt_0000489,u0049_J1,0,Paid Search - Brand,Paid Search,5,1,1
+evt_0000490,u0049_J1,0,Paid Search - Brand,Paid Search,5,1,1
+evt_0000491,u0049_J1,0,Paid Search - Brand,Paid Search,20,1,1
+evt_0000492,u0049_J1,0,Paid Search - Brand,Paid Search,24,1,1
+evt_0000493,u0049_J1,0,Paid Search - Brand,Paid Search,27,1,1
+evt_0000494,u0049_J1,0,Paid Search - Brand,Paid Search,31,0,1
+evt_0000495,u0049_J1,0,Paid Search - Brand,Paid Search,31,0,1
+evt_0000496,u0049_J1,0,Paid Search - Brand,Paid Search,33,0,1
+evt_0000497,u0049_J1,0,Paid Search - Brand,Paid Search,65,0,0
+evt_0000498,u0049_J1,0,Paid Search - Brand,Paid Search,65,0,0
+evt_0000499,u0049_J1,0,Paid Search - Brand,Paid Search,76,0,0
+evt_0000500,u0049_J1,0,Paid Search - Brand,Paid Search,76,0,0
+evt_0000501,u0050_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000502,u0050_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000503,u0050_J1,0,ILS - Apartments.com,ILS,11,1,1
+evt_0000504,u0050_J1,0,ILS - Apartments.com,ILS,29,1,1
+evt_0000505,u0050_J1,0,ILS - Apartments.com,ILS,29,1,1
+evt_0000506,u0050_J1,0,ILS - Apartments.com,ILS,29,1,1
+evt_0000507,u0050_J1,0,ILS - Apartments.com,ILS,58,0,1
+evt_0000508,u0050_J1,0,ILS - Apartments.com,ILS,58,0,1
+evt_0000509,u0050_J1,0,ILS - Apartments.com,ILS,78,0,0
+evt_0000510,u0050_J1,0,ILS - Apartments.com,ILS,79,0,0
+evt_0000511,u0050_J1,0,ILS - Apartments.com,ILS,79,0,0
+evt_0000512,u0050_J1,0,ILS - Apartments.com,ILS,79,0,0
+evt_0000513,u0050_J1,0,ILS - Apartments.com,ILS,84,0,0
+evt_0000514,u0050_J1,0,ILS - Apartments.com,ILS,86,0,0
+evt_0000515,u0051_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000516,u0051_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000517,u0051_J1,0,Paid Search - Brand,Paid Search,9,1,1
+evt_0000518,u0051_J1,0,Paid Search - Brand,Paid Search,9,1,1
+evt_0000519,u0052_J1,1,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000520,u0052_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000521,u0052_J1,0,Paid Search - Non-Brand,Paid Search,18,1,1
+evt_0000522,u0052_J1,0,Paid Search - Non-Brand,Paid Search,18,1,1
+evt_0000523,u0052_J1,0,Paid Search - Non-Brand,Paid Search,38,0,1
+evt_0000524,u0052_J1,0,Paid Search - Non-Brand,Paid Search,38,0,1
+evt_0000525,u0053_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000526,u0053_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000527,u0053_J1,0,Paid Search - Brand,Paid Search,2,1,1
+evt_0000528,u0053_J1,0,Paid Search - Brand,Paid Search,2,1,1
+evt_0000529,u0053_J1,0,Paid Search - Brand,Paid Search,2,1,1
+evt_0000530,u0054_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000531,u0054_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000532,u0054_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000533,u0054_J1,0,ILS - Zillow Rentals,ILS,17,1,1
+evt_0000534,u0054_J1,0,ILS - Zillow Rentals,ILS,26,1,1
+evt_0000535,u0054_J1,0,ILS - Zillow Rentals,ILS,26,1,1
+evt_0000536,u0054_J1,0,ILS - Zillow Rentals,ILS,26,1,1
+evt_0000537,u0054_J1,0,ILS - Zillow Rentals,ILS,29,1,1
+evt_0000538,u0054_J1,0,ILS - Zillow Rentals,ILS,38,0,1
+evt_0000539,u0054_J1,0,ILS - Zillow Rentals,ILS,50,0,1
+evt_0000540,u0054_J1,0,ILS - Zillow Rentals,ILS,50,0,1
+evt_0000541,u0055_J1,1,Organic Search,Organic,0,1,1
+evt_0000542,u0055_J1,0,Organic Search,Organic,0,1,1
+evt_0000543,u0055_J1,0,Organic Search,Organic,23,1,1
+evt_0000544,u0055_J1,0,Organic Search,Organic,23,1,1
+evt_0000545,u0055_J1,0,Organic Search,Organic,23,1,1
+evt_0000546,u0055_J1,0,Organic Search,Organic,27,1,1
+evt_0000547,u0055_J1,0,Organic Search,Organic,27,1,1
+evt_0000548,u0055_J1,0,Organic Search,Organic,27,1,1
+evt_0000549,u0055_J1,0,Organic Search,Organic,28,1,1
+evt_0000550,u0055_J1,0,Organic Search,Organic,39,0,1
+evt_0000551,u0055_J1,0,Organic Search,Organic,41,0,1
+evt_0000552,u0055_J1,0,Organic Search,Organic,47,0,1
+evt_0000553,u0055_J1,0,Organic Search,Organic,59,0,1
+evt_0000554,u0055_J1,0,Organic Search,Organic,59,0,1
+evt_0000555,u0055_J1,0,Organic Search,Organic,59,0,1
+evt_0000556,u0055_J2,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000557,u0055_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000558,u0055_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000559,u0055_J2,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000560,u0055_J2,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000561,u0056_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000562,u0056_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000563,u0056_J1,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000564,u0056_J1,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000565,u0056_J1,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000566,u0056_J1,0,ILS - Apartments.com,ILS,55,0,1
+evt_0000567,u0056_J1,0,ILS - Apartments.com,ILS,55,0,1
+evt_0000568,u0056_J1,0,ILS - Apartments.com,ILS,55,0,1
+evt_0000569,u0056_J1,0,ILS - Apartments.com,ILS,57,0,1
+evt_0000570,u0056_J1,0,ILS - Apartments.com,ILS,57,0,1
+evt_0000571,u0057_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000572,u0057_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000573,u0057_J1,0,ILS - Apartments.com,ILS,31,0,1
+evt_0000574,u0057_J1,0,ILS - Apartments.com,ILS,31,0,1
+evt_0000575,u0057_J1,0,ILS - Apartments.com,ILS,31,0,1
+evt_0000576,u0057_J1,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000577,u0057_J1,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000578,u0058_J1,1,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000579,u0058_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000580,u0058_J1,0,Paid Search - Non-Brand,Paid Search,17,1,1
+evt_0000581,u0058_J1,0,Paid Search - Non-Brand,Paid Search,28,1,1
+evt_0000582,u0058_J1,0,Paid Search - Non-Brand,Paid Search,31,0,1
+evt_0000583,u0058_J1,0,Paid Search - Non-Brand,Paid Search,31,0,1
+evt_0000584,u0058_J1,0,Paid Search - Non-Brand,Paid Search,31,0,1
+evt_0000585,u0059_J1,1,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000586,u0059_J1,0,Paid Search - Non-Brand,Paid Search,0,1,1
+evt_0000587,u0059_J1,0,Paid Search - Non-Brand,Paid Search,1,1,1
+evt_0000588,u0059_J1,0,Paid Search - Non-Brand,Paid Search,7,1,1
+evt_0000589,u0059_J1,0,Paid Search - Non-Brand,Paid Search,7,1,1
+evt_0000590,u0059_J1,0,Paid Search - Non-Brand,Paid Search,10,1,1
+evt_0000591,u0059_J1,0,Paid Search - Non-Brand,Paid Search,12,1,1
+evt_0000592,u0059_J1,0,Paid Search - Non-Brand,Paid Search,23,1,1
+evt_0000593,u0059_J1,0,Paid Search - Non-Brand,Paid Search,23,1,1
+evt_0000594,u0060_J1,1,Referral - Resident,Referral,0,1,1
+evt_0000595,u0060_J1,0,Referral - Resident,Referral,0,1,1
+evt_0000596,u0060_J1,0,Referral - Resident,Referral,15,1,1
+evt_0000597,u0060_J1,0,Referral - Resident,Referral,15,1,1
+evt_0000598,u0060_J1,0,Referral - Resident,Referral,15,1,1
+evt_0000599,u0060_J1,0,Referral - Resident,Referral,18,1,1
+evt_0000600,u0060_J1,0,Referral - Resident,Referral,18,1,1
+evt_0000601,u0061_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000602,u0061_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000603,u0061_J1,0,ILS - Zillow Rentals,ILS,8,1,1
+evt_0000604,u0061_J1,0,ILS - Zillow Rentals,ILS,10,1,1
+evt_0000605,u0061_J1,0,ILS - Zillow Rentals,ILS,11,1,1
+evt_0000606,u0061_J1,0,ILS - Zillow Rentals,ILS,11,1,1
+evt_0000607,u0061_J1,0,ILS - Zillow Rentals,ILS,16,1,1
+evt_0000608,u0061_J1,0,ILS - Zillow Rentals,ILS,41,0,1
+evt_0000609,u0061_J1,0,ILS - Zillow Rentals,ILS,41,0,1
+evt_0000610,u0061_J2,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000611,u0061_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000612,u0061_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000613,u0061_J2,0,ILS - Apartments.com,ILS,18,1,1
+evt_0000614,u0061_J2,0,ILS - Apartments.com,ILS,18,1,1
+evt_0000615,u0061_J2,0,ILS - Apartments.com,ILS,18,1,1
+evt_0000616,u0062_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000617,u0062_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000618,u0062_J1,0,Paid Search - Brand,Paid Search,4,1,1
+evt_0000619,u0062_J2,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000620,u0062_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000621,u0062_J2,0,ILS - Apartments.com,ILS,6,1,1
+evt_0000622,u0062_J2,0,ILS - Apartments.com,ILS,6,1,1
+evt_0000623,u0062_J2,0,ILS - Apartments.com,ILS,6,1,1
+evt_0000624,u0062_J2,0,ILS - Apartments.com,ILS,22,1,1
+evt_0000625,u0062_J2,0,ILS - Apartments.com,ILS,26,1,1
+evt_0000626,u0062_J2,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000627,u0062_J2,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000628,u0062_J2,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000629,u0063_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000630,u0063_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000631,u0063_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000632,u0063_J1,0,ILS - Zillow Rentals,ILS,2,1,1
+evt_0000633,u0063_J1,0,ILS - Zillow Rentals,ILS,2,1,1
+evt_0000634,u0063_J1,0,ILS - Zillow Rentals,ILS,19,1,1
+evt_0000635,u0063_J1,0,ILS - Zillow Rentals,ILS,19,1,1
+evt_0000636,u0063_J1,0,ILS - Zillow Rentals,ILS,19,1,1
+evt_0000637,u0063_J1,0,ILS - Zillow Rentals,ILS,33,0,1
+evt_0000638,u0063_J1,0,ILS - Zillow Rentals,ILS,33,0,1
+evt_0000639,u0063_J2,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000640,u0063_J2,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000641,u0063_J2,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000642,u0063_J2,0,ILS - Apartments.com,ILS,35,0,1
+evt_0000643,u0063_J2,0,ILS - Apartments.com,ILS,58,0,1
+evt_0000644,u0063_J2,0,ILS - Apartments.com,ILS,58,0,1
+evt_0000645,u0063_J2,0,ILS - Apartments.com,ILS,58,0,1
+evt_0000646,u0063_J2,0,ILS - Apartments.com,ILS,70,0,0
+evt_0000647,u0063_J2,0,ILS - Apartments.com,ILS,70,0,0
+evt_0000648,u0063_J2,0,ILS - Apartments.com,ILS,70,0,0
+evt_0000649,u0063_J2,0,ILS - Apartments.com,ILS,96,0,0
+evt_0000650,u0063_J2,0,ILS - Apartments.com,ILS,96,0,0
+evt_0000651,u0063_J2,0,ILS - Apartments.com,ILS,96,0,0
+evt_0000652,u0064_J1,1,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000653,u0064_J1,0,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000654,u0064_J1,0,Paid Social - TikTok,Paid Social,4,1,1
+evt_0000655,u0064_J1,0,Paid Social - TikTok,Paid Social,4,1,1
+evt_0000656,u0064_J1,0,Paid Social - TikTok,Paid Social,4,1,1
+evt_0000657,u0064_J1,0,Paid Social - TikTok,Paid Social,37,0,1
+evt_0000658,u0064_J1,0,Paid Social - TikTok,Paid Social,37,0,1
+evt_0000659,u0064_J1,0,Paid Social - TikTok,Paid Social,37,0,1
+evt_0000660,u0065_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000661,u0065_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000662,u0065_J1,0,Paid Social - Meta,Paid Social,21,1,1
+evt_0000663,u0065_J1,0,Paid Social - Meta,Paid Social,21,1,1
+evt_0000664,u0065_J1,0,Paid Social - Meta,Paid Social,21,1,1
+evt_0000665,u0065_J1,0,Paid Social - Meta,Paid Social,24,1,1
+evt_0000666,u0065_J1,0,Paid Social - Meta,Paid Social,41,0,1
+evt_0000667,u0065_J1,0,Paid Social - Meta,Paid Social,46,0,1
+evt_0000668,u0065_J1,0,Paid Social - Meta,Paid Social,48,0,1
+evt_0000669,u0065_J1,0,Paid Social - Meta,Paid Social,48,0,1
+evt_0000670,u0065_J1,0,Paid Social - Meta,Paid Social,48,0,1
+evt_0000671,u0065_J1,0,Paid Social - Meta,Paid Social,56,0,1
+evt_0000672,u0065_J1,0,Paid Social - Meta,Paid Social,58,0,1
+evt_0000673,u0065_J1,0,Paid Social - Meta,Paid Social,58,0,1
+evt_0000674,u0065_J1,0,Paid Social - Meta,Paid Social,58,0,1
+evt_0000675,u0065_J1,0,Paid Social - Meta,Paid Social,83,0,0
+evt_0000676,u0065_J1,0,Paid Social - Meta,Paid Social,83,0,0
+evt_0000677,u0065_J1,0,Paid Social - Meta,Paid Social,83,0,0
+evt_0000678,u0066_J1,1,Direct,Direct,0,1,1
+evt_0000679,u0066_J1,0,Direct,Direct,0,1,1
+evt_0000680,u0066_J1,0,Direct,Direct,14,1,1
+evt_0000681,u0066_J1,0,Direct,Direct,14,1,1
+evt_0000682,u0066_J1,0,Direct,Direct,14,1,1
+evt_0000683,u0066_J1,0,Direct,Direct,14,1,1
+evt_0000684,u0066_J1,0,Direct,Direct,27,1,1
+evt_0000685,u0066_J1,0,Direct,Direct,30,1,1
+evt_0000686,u0066_J1,0,Direct,Direct,30,1,1
+evt_0000687,u0066_J1,0,Direct,Direct,30,1,1
+evt_0000688,u0066_J1,0,Direct,Direct,33,0,1
+evt_0000689,u0066_J1,0,Direct,Direct,40,0,1
+evt_0000690,u0066_J1,0,Direct,Direct,48,0,1
+evt_0000691,u0066_J1,0,Direct,Direct,52,0,1
+evt_0000692,u0066_J1,0,Direct,Direct,52,0,1
+evt_0000693,u0066_J1,0,Direct,Direct,52,0,1
+evt_0000694,u0066_J1,0,Direct,Direct,71,0,0
+evt_0000695,u0066_J1,0,Direct,Direct,71,0,0
+evt_0000696,u0067_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000697,u0067_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000698,u0067_J1,0,Paid Search - Brand,Paid Search,12,1,1
+evt_0000699,u0067_J1,0,Paid Search - Brand,Paid Search,12,1,1
+evt_0000700,u0067_J2,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000701,u0067_J2,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000702,u0067_J2,0,Paid Search - Brand,Paid Search,16,1,1
+evt_0000703,u0068_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000704,u0068_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000705,u0069_J1,1,Direct,Direct,0,1,1
+evt_0000706,u0069_J1,0,Direct,Direct,0,1,1
+evt_0000707,u0069_J1,0,Direct,Direct,0,1,1
+evt_0000708,u0069_J1,0,Direct,Direct,23,1,1
+evt_0000709,u0069_J1,0,Direct,Direct,23,1,1
+evt_0000710,u0069_J1,0,Direct,Direct,23,1,1
+evt_0000711,u0069_J2,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000712,u0069_J2,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000713,u0069_J2,0,Paid Search - Brand,Paid Search,11,1,1
+evt_0000714,u0069_J2,0,Paid Search - Brand,Paid Search,11,1,1
+evt_0000715,u0069_J2,0,Paid Search - Brand,Paid Search,11,1,1
+evt_0000716,u0069_J2,0,Paid Search - Brand,Paid Search,43,0,1
+evt_0000717,u0069_J2,0,Paid Search - Brand,Paid Search,43,0,1
+evt_0000718,u0070_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000719,u0070_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000720,u0070_J1,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000721,u0070_J1,0,Paid Search - Brand,Paid Search,12,1,1
+evt_0000722,u0070_J1,0,Paid Search - Brand,Paid Search,16,1,1
+evt_0000723,u0070_J1,0,Paid Search - Brand,Paid Search,23,1,1
+evt_0000724,u0070_J1,0,Paid Search - Brand,Paid Search,25,1,1
+evt_0000725,u0070_J1,0,Paid Search - Brand,Paid Search,25,1,1
+evt_0000726,u0070_J1,0,Paid Search - Brand,Paid Search,25,1,1
+evt_0000727,u0070_J1,0,Paid Search - Brand,Paid Search,60,0,1
+evt_0000728,u0070_J1,0,Paid Search - Brand,Paid Search,60,0,1
+evt_0000729,u0070_J1,0,Paid Search - Brand,Paid Search,60,0,1
+evt_0000730,u0071_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000731,u0071_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000732,u0071_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000733,u0071_J1,0,ILS - Apartments.com,ILS,4,1,1
+evt_0000734,u0072_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000735,u0072_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000736,u0072_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000737,u0072_J1,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000738,u0072_J1,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000739,u0072_J1,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000740,u0073_J1,1,ILS - Apartment List,ILS,0,1,1
+evt_0000741,u0073_J1,0,ILS - Apartment List,ILS,0,1,1
+evt_0000742,u0073_J1,0,ILS - Apartment List,ILS,0,1,1
+evt_0000743,u0073_J1,0,ILS - Apartment List,ILS,32,0,1
+evt_0000744,u0073_J1,0,ILS - Apartment List,ILS,32,0,1
+evt_0000745,u0073_J1,0,ILS - Apartment List,ILS,32,0,1
+evt_0000746,u0073_J2,1,ILS - Apartment List,ILS,0,1,1
+evt_0000747,u0073_J2,0,ILS - Apartment List,ILS,0,1,1
+evt_0000748,u0074_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000749,u0074_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000750,u0074_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000751,u0074_J1,0,ILS - Apartments.com,ILS,13,1,1
+evt_0000752,u0074_J1,0,ILS - Apartments.com,ILS,13,1,1
+evt_0000753,u0074_J1,0,ILS - Apartments.com,ILS,13,1,1
+evt_0000754,u0074_J1,0,ILS - Apartments.com,ILS,34,0,1
+evt_0000755,u0074_J1,0,ILS - Apartments.com,ILS,34,0,1
+evt_0000756,u0074_J1,0,ILS - Apartments.com,ILS,60,0,1
+evt_0000757,u0074_J1,0,ILS - Apartments.com,ILS,60,0,1
+evt_0000758,u0074_J1,0,ILS - Apartments.com,ILS,80,0,0
+evt_0000759,u0074_J1,0,ILS - Apartments.com,ILS,80,0,0
+evt_0000760,u0074_J2,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000761,u0074_J2,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000762,u0074_J2,0,Paid Social - Meta,Paid Social,25,1,1
+evt_0000763,u0074_J2,0,Paid Social - Meta,Paid Social,25,1,1
+evt_0000764,u0075_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000765,u0075_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000766,u0075_J1,0,Paid Social - Meta,Paid Social,0,1,1
+evt_0000767,u0075_J1,0,Paid Social - Meta,Paid Social,3,1,1
+evt_0000768,u0075_J1,0,Paid Social - Meta,Paid Social,3,1,1
+evt_0000769,u0075_J1,0,Paid Social - Meta,Paid Social,3,1,1
+evt_0000770,u0075_J1,0,Paid Social - Meta,Paid Social,20,1,1
+evt_0000771,u0075_J2,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000772,u0075_J2,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000773,u0075_J2,0,Paid Search - Brand,Paid Search,0,1,1
+evt_0000774,u0075_J2,0,Paid Search - Brand,Paid Search,6,1,1
+evt_0000775,u0075_J2,0,Paid Search - Brand,Paid Search,6,1,1
+evt_0000776,u0075_J2,0,Paid Search - Brand,Paid Search,6,1,1
+evt_0000777,u0075_J2,0,Paid Search - Brand,Paid Search,16,1,1
+evt_0000778,u0075_J2,0,Paid Search - Brand,Paid Search,16,1,1
+evt_0000779,u0075_J2,0,Paid Search - Brand,Paid Search,36,0,1
+evt_0000780,u0075_J2,0,Paid Search - Brand,Paid Search,36,0,1
+evt_0000781,u0075_J2,0,Paid Search - Brand,Paid Search,66,0,0
+evt_0000782,u0075_J2,0,Paid Search - Brand,Paid Search,66,0,0
+evt_0000783,u0076_J1,1,Organic Search,Organic,0,1,1
+evt_0000784,u0076_J1,0,Organic Search,Organic,0,1,1
+evt_0000785,u0076_J1,0,Organic Search,Organic,0,1,1
+evt_0000786,u0076_J1,0,Organic Search,Organic,2,1,1
+evt_0000787,u0076_J1,0,Organic Search,Organic,2,1,1
+evt_0000788,u0076_J1,0,Organic Search,Organic,19,1,1
+evt_0000789,u0077_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000790,u0077_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000791,u0077_J1,0,ILS - Zillow Rentals,ILS,8,1,1
+evt_0000792,u0077_J1,0,ILS - Zillow Rentals,ILS,8,1,1
+evt_0000793,u0077_J1,0,ILS - Zillow Rentals,ILS,18,1,1
+evt_0000794,u0077_J1,0,ILS - Zillow Rentals,ILS,24,1,1
+evt_0000795,u0077_J1,0,ILS - Zillow Rentals,ILS,27,1,1
+evt_0000796,u0077_J1,0,ILS - Zillow Rentals,ILS,31,0,1
+evt_0000797,u0077_J1,0,ILS - Zillow Rentals,ILS,31,0,1
+evt_0000798,u0077_J1,0,ILS - Zillow Rentals,ILS,31,0,1
+evt_0000799,u0077_J1,0,ILS - Zillow Rentals,ILS,33,0,1
+evt_0000800,u0077_J1,0,ILS - Zillow Rentals,ILS,43,0,1
+evt_0000801,u0077_J1,0,ILS - Zillow Rentals,ILS,43,0,1
+evt_0000802,u0077_J1,0,ILS - Zillow Rentals,ILS,43,0,1
+evt_0000803,u0077_J1,0,ILS - Zillow Rentals,ILS,64,0,0
+evt_0000804,u0077_J1,0,ILS - Zillow Rentals,ILS,64,0,0
+evt_0000805,u0077_J1,0,ILS - Zillow Rentals,ILS,64,0,0
+evt_0000806,u0078_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000807,u0078_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000808,u0078_J1,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000809,u0078_J1,0,ILS - Zillow Rentals,ILS,11,1,1
+evt_0000810,u0078_J1,0,ILS - Zillow Rentals,ILS,11,1,1
+evt_0000811,u0078_J1,0,ILS - Zillow Rentals,ILS,18,1,1
+evt_0000812,u0078_J2,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000813,u0078_J2,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000814,u0078_J2,0,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000815,u0078_J2,0,ILS - Zillow Rentals,ILS,3,1,1
+evt_0000816,u0078_J2,0,ILS - Zillow Rentals,ILS,3,1,1
+evt_0000817,u0078_J2,0,ILS - Zillow Rentals,ILS,3,1,1
+evt_0000818,u0078_J2,0,ILS - Zillow Rentals,ILS,3,1,1
+evt_0000819,u0078_J2,0,ILS - Zillow Rentals,ILS,14,1,1
+evt_0000820,u0078_J2,0,ILS - Zillow Rentals,ILS,32,0,1
+evt_0000821,u0078_J2,0,ILS - Zillow Rentals,ILS,32,0,1
+evt_0000822,u0078_J2,0,ILS - Zillow Rentals,ILS,47,0,1
+evt_0000823,u0078_J2,0,ILS - Zillow Rentals,ILS,47,0,1
+evt_0000824,u0079_J1,1,ILS - Apartments.com,ILS,0,1,1
+evt_0000825,u0079_J1,0,ILS - Apartments.com,ILS,0,1,1
+evt_0000826,u0079_J1,0,ILS - Apartments.com,ILS,4,1,1
+evt_0000827,u0079_J1,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000828,u0079_J1,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000829,u0079_J1,0,ILS - Apartments.com,ILS,33,0,1
+evt_0000830,u0079_J1,0,ILS - Apartments.com,ILS,40,0,1
+evt_0000831,u0079_J1,0,ILS - Apartments.com,ILS,40,0,1
+evt_0000832,u0079_J1,0,ILS - Apartments.com,ILS,40,0,1
+evt_0000833,u0079_J1,0,ILS - Apartments.com,ILS,67,0,0
+evt_0000834,u0079_J1,0,ILS - Apartments.com,ILS,67,0,0
+evt_0000835,u0079_J1,0,ILS - Apartments.com,ILS,67,0,0
+evt_0000836,u0079_J1,0,ILS - Apartments.com,ILS,85,0,0
+evt_0000837,u0079_J1,0,ILS - Apartments.com,ILS,85,0,0
+evt_0000838,u0080_J1,1,Organic Search,Organic,0,1,1
+evt_0000839,u0080_J1,0,Organic Search,Organic,0,1,1
+evt_0000840,u0080_J1,0,Organic Search,Organic,0,1,1
+evt_0000841,u0080_J1,0,Organic Search,Organic,9,1,1
+evt_0000842,u0080_J1,0,Organic Search,Organic,9,1,1
+evt_0000843,u0080_J1,0,Organic Search,Organic,10,1,1
+evt_0000844,u0080_J1,0,Organic Search,Organic,13,1,1
+evt_0000845,u0080_J1,0,Organic Search,Organic,22,1,1
+evt_0000846,u0080_J1,0,Organic Search,Organic,41,0,1
+evt_0000847,u0080_J1,0,Organic Search,Organic,41,0,1
+evt_0000848,u0081_J1,1,Paid Search - Brand,Paid Search,0,1,1
+evt_0000849,u0081_J1,0,Paid Search - Brand,Paid Search,2,1,1
+evt_0000850,u0081_J1,0,Paid Search - Brand,Paid Search,21,1,1
+evt_0000851,u0082_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000852,u0082_J1,0,Paid Social - Meta,Paid Social,4,1,1
+evt_0000853,u0082_J1,0,Paid Social - Meta,Paid Social,32,0,1
+evt_0000854,u0083_J1,1,Paid Social - Meta,Paid Social,0,1,1
+evt_0000855,u0083_J1,0,Paid Social - Meta,Paid Social,4,1,1
+evt_0000856,u0083_J1,0,Paid Social - Meta,Paid Social,5,1,1
+evt_0000857,u0084_J1,1,Paid Social - TikTok,Paid Social,0,1,1
+evt_0000858,u0084_J1,0,Paid Social - TikTok,Paid Social,4,1,1
+evt_0000859,u0084_J1,0,Paid Social - TikTok,Paid Social,11,1,1
+evt_0000860,u0085_J1,1,ILS - Zillow Rentals,ILS,0,1,1
+evt_0000861,u0085_J1,0,ILS - Zillow Rentals,ILS,6,1,1
+evt_0000862,u0085_J1,0,ILS - Zillow Rentals,ILS,44,0,1

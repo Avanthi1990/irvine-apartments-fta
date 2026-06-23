@@ -1,0 +1,19 @@
+# Private / local-only (comments must be on their OWN line in .gitignore)
+INTERVIEW_NOTES.md
+LEARNING_NOTES.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt
+dbt_packages/
+logs/
+target/
+.user.yml
+# connection profile may hold credentials; ship profiles.yml.example instead
+profiles.yml
+
+# OS
+.DS_Store

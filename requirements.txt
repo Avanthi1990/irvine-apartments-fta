@@ -1,0 +1,6 @@
+dbt-core==1.10.22
+dbt-postgres==1.9.1
+pandas==2.3.3
+plotly==6.8.0
+psycopg2-binary==2.9.12
+streamlit==1.50.0

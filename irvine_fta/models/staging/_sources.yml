@@ -1,0 +1,23 @@
+version: 2
+
+# A "source" tells dbt about a table that already exists in the warehouse and
+# was loaded by something OUTSIDE dbt (here: our CSV load script). Models then
+# read it via {{ source('raw', 'events') }}, which is what builds dbt's lineage
+# graph (raw.events -> stg_events -> ...).
+sources:
+  - name: raw
+    description: "Landing zone for data loaded from outside dbt. Faithful to source systems; nothing computed."
+    schema: raw
+    tables:
+      - name: events
+        description: >
+          One row per leasing clickstream event (page views, tours, leases, ...).
+          Contains ONLY fields a real event tracker would emit. The pre-computed
+          attribution 'answer key' is deliberately kept in a separate table
+          (raw.events_ground_truth) so the pipeline cannot read its own answers.
+        columns:
+          - name: event_id
+            description: "Primary key. One row per event."
+            data_tests:
+              - unique
+              - not_null

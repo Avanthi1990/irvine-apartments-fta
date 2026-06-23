@@ -1,0 +1,16 @@
+# Template connection profile. Copy to profiles.yml and fill in your own values.
+#   cp profiles.yml.example profiles.yml
+#
+# The profile name here must match the `profile:` key in dbt_project.yml.
+irvine_fta:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: <your_postgres_user>
+      password: <your_password_or_empty_for_trust_auth>
+      dbname: irvine_fta
+      schema: dbt
+      threads: 4

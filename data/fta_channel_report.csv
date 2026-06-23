@@ -1,0 +1,9 @@
+fta_channel_group,journeys,leads_credited,tours_credited,leases,lead_rate,tour_rate
+ILS,42,16,9,2,0.381,0.214
+Paid Social,25,15,9,1,0.6,0.36
+Paid Search,22,12,6,2,0.545,0.273
+Organic,9,3,2,0,0.333,0.222
+Referral,4,1,1,0,0.25,0.25
+Email,3,3,2,0,1.0,0.667
+Direct,2,1,1,1,0.5,0.5
+Display,1,0,0,0,0.0,0.0

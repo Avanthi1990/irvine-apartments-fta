@@ -1,0 +1,109 @@
+user_id,derived_journey_id,first_touch_ts,fta_channel,fta_channel_group,fta_is_paid,fta_campaign,community_id,community_name,region,n_events,n_sessions,lead_any,lead_credited,tour_any,tour_credited,tour_outside_window,lease_signed
+u0001,u0001_DJ1,2026-02-05 22:00:00,Paid Search - Non-Brand,Paid Search,1,pmax_brand_2026,IRV-STONECREEK,Stonecreek,Irvine,8,3,0,0,0,0,0,0
+u0002,u0002_DJ1,2025-10-30 21:00:00,ILS - Apartments.com,ILS,1,ils_always_on,IRV-QUAILHILL,The Village at Quail Hill,Irvine,4,2,0,0,0,0,0,0
+u0003,u0003_DJ1,2026-01-14 09:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,SV-CRESCENT,Crescent Village,Silicon Valley,10,3,1,1,1,1,0,0
+u0004,u0004_DJ1,2025-11-02 00:00:00,Organic Search,Organic,0,(organic),IRV-CADENCE,Cadence Park,Irvine,10,4,0,0,0,0,0,0
+u0005,u0005_DJ1,2025-05-11 09:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,IRV-QUAILHILL,The Village at Quail Hill,Irvine,3,1,0,0,0,0,0,0
+u0006,u0006_DJ1,2025-06-04 08:00:00,Organic Search,Organic,0,(organic),IRV-PROMENADE,Promenade,Irvine,3,1,0,0,0,0,0,0
+u0006,u0006_DJ2,2025-12-04 08:00:00,Organic Search,Organic,0,(organic),SV-MIO,Mio,Silicon Valley,8,4,0,0,0,0,0,0
+u0007,u0007_DJ1,2025-10-26 08:00:00,ILS - Apartments.com,ILS,1,ils_always_on,NB-NORTHPARK,Newport North,Newport Beach,3,1,0,0,0,0,0,0
+u0008,u0008_DJ1,2025-10-20 05:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-STONECREEK,Stonecreek,Irvine,14,4,1,1,1,1,0,0
+u0009,u0009_DJ1,2026-01-01 21:00:00,Organic Search,Organic,0,(organic),IRV-WOODBURY,Woodbury Court,Irvine,10,4,0,0,0,0,0,0
+u0009,u0009_DJ2,2026-06-16 03:00:00,Organic Search,Organic,0,(organic),IRV-QUAILHILL,The Village at Quail Hill,Irvine,3,1,0,0,0,0,0,0
+u0010,u0010_DJ1,2026-01-12 09:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,NB-NORTHPARK,Newport North,Newport Beach,5,2,0,0,0,0,0,0
+u0011,u0011_DJ1,2025-12-27 07:00:00,Paid Search - Non-Brand,Paid Search,1,geo_irvine_lease,LA-PLAYAVISTA,The Villas at Playa Vista,West LA,4,1,1,1,0,0,0,0
+u0012,u0012_DJ1,2026-01-23 08:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,SV-MIO,Mio,Silicon Valley,9,3,0,0,0,0,0,0
+u0013,u0013_DJ1,2025-05-08 03:00:00,Email - Nurture,Email,0,nurture_drip_leads,SD-MIRABELLA,Mira Bella,San Diego,13,4,1,1,1,1,0,0
+u0014,u0014_DJ1,2025-10-08 07:00:00,ILS - Apartment List,ILS,1,ils_always_on,IRV-PROMENADE,Promenade,Irvine,6,2,1,1,0,0,0,0
+u0014,u0014_DJ2,2026-05-01 13:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SD-ALDEA,Aldea at Torrey Hills,San Diego,7,3,0,0,0,0,0,0
+u0015,u0015_DJ1,2025-09-07 02:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SD-ALDEA,Aldea at Torrey Hills,San Diego,10,4,0,0,0,0,0,0
+u0016,u0016_DJ1,2025-10-17 07:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,9,4,0,0,0,0,0,0
+u0017,u0017_DJ1,2025-05-28 02:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,IRV-PROMENADE,Promenade,Irvine,4,1,1,1,0,0,0,0
+u0017,u0017_DJ2,2025-10-05 02:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-QUAILHILL,The Village at Quail Hill,Irvine,5,2,0,0,0,0,0,0
+u0018,u0018_DJ1,2025-07-19 01:00:00,Paid Social - TikTok,Paid Social,1,tiktok_giveaway_q2,NB-SANJOAQUIN,San Joaquin,Newport Beach,4,2,0,0,0,0,0,0
+u0018,u0018_DJ2,2026-03-13 07:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-QUAILHILL,The Village at Quail Hill,Irvine,9,3,1,1,1,1,0,0
+u0019,u0019_DJ1,2025-12-02 06:00:00,Paid Search - Brand,Paid Search,1,pmax_brand_2026,SD-ALDEA,Aldea at Torrey Hills,San Diego,14,4,1,1,1,1,0,0
+u0020,u0020_DJ1,2025-07-11 07:00:00,Paid Social - TikTok,Paid Social,1,tiktok_giveaway_q2,SD-ALDEA,Aldea at Torrey Hills,San Diego,7,2,1,1,1,1,0,0
+u0020,u0020_DJ2,2025-12-13 12:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-CADENCE,Cadence Park,Irvine,8,3,0,0,0,0,0,0
+u0021,u0021_DJ1,2025-04-27 04:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,NB-SANJOAQUIN,San Joaquin,Newport Beach,20,5,1,1,1,1,0,1
+u0022,u0022_DJ1,2025-04-28 23:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-WOODBURY,Woodbury Court,Irvine,14,4,0,0,1,1,0,0
+u0023,u0023_DJ1,2025-07-01 08:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,LA-PLAYAVISTA,The Villas at Playa Vista,West LA,13,4,1,1,0,0,0,0
+u0023,u0023_DJ2,2026-04-02 08:00:00,ILS - Apartment List,ILS,1,ils_always_on,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,8,3,0,0,0,0,0,0
+u0024,u0024_DJ1,2025-07-27 21:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,NB-PROMONTORY,Promontory Point,Newport Beach,2,1,0,0,0,0,0,0
+u0024,u0024_DJ2,2026-03-13 21:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,7,3,0,0,0,0,0,0
+u0025,u0025_DJ1,2025-12-22 02:00:00,Referral - Resident,Referral,0,resident_referral_500,SD-ALDEA,Aldea at Torrey Hills,San Diego,13,4,1,1,1,1,0,0
+u0026,u0026_DJ1,2025-10-21 21:00:00,ILS - Apartments.com,ILS,1,ils_always_on,IRV-CADENCE,Cadence Park,Irvine,13,4,1,1,1,1,0,0
+u0027,u0027_DJ1,2025-09-24 06:00:00,Paid Social - TikTok,Paid Social,1,meta_lookalike_renters,NB-BAYVIEW,Bayview,Newport Beach,4,1,1,1,0,0,0,0
+u0028,u0028_DJ1,2025-07-13 07:00:00,Paid Search - Non-Brand,Paid Search,1,geo_irvine_lease,NB-BAYVIEW,Bayview,Newport Beach,8,3,0,0,0,0,0,0
+u0029,u0029_DJ1,2025-07-15 22:00:00,Paid Search - Non-Brand,Paid Search,1,nonbrand_2br_socal,SV-MIO,Mio,Silicon Valley,17,5,1,1,1,0,1,1
+u0030,u0030_DJ1,2025-10-10 02:00:00,Referral - Resident,Referral,0,resident_referral_500,IRV-PROMENADE,Promenade,Irvine,2,1,0,0,0,0,0,0
+u0030,u0030_DJ2,2026-05-31 02:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SV-CRESCENT,Crescent Village,Silicon Valley,2,1,0,0,0,0,0,0
+u0031,u0031_DJ1,2025-10-22 02:00:00,Paid Search - Brand,Paid Search,1,nonbrand_2br_socal,LA-PLAYAVISTA,The Villas at Playa Vista,West LA,2,1,0,0,0,0,0,0
+u0032,u0032_DJ1,2026-01-30 05:00:00,Email - Nurture,Email,0,nurture_drip_leads,IRV-QUAILHILL,The Village at Quail Hill,Irvine,11,3,1,1,1,1,0,0
+u0033,u0033_DJ1,2025-07-01 08:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,SD-ALDEA,Aldea at Torrey Hills,San Diego,17,6,1,1,1,0,1,0
+u0033,u0033_DJ2,2026-04-15 17:00:00,Email - Nurture,Email,0,tour_reminder,SV-MIO,Mio,Silicon Valley,6,2,1,1,0,0,0,0
+u0034,u0034_DJ1,2025-06-05 00:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SV-CRESCENT,Crescent Village,Silicon Valley,10,3,1,1,0,0,0,0
+u0035,u0035_DJ1,2025-08-11 21:00:00,Paid Search - Brand,Paid Search,1,pmax_brand_2026,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,4,2,0,0,0,0,0,0
+u0036,u0036_DJ1,2025-08-23 01:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SV-CRESCENT,Crescent Village,Silicon Valley,6,2,0,0,0,0,0,0
+u0036,u0036_DJ2,2026-04-17 10:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,IRV-QUAILHILL,The Village at Quail Hill,Irvine,4,1,1,1,0,0,0,0
+u0037,u0037_DJ1,2025-09-04 21:00:00,Referral - Resident,Referral,0,resident_referral_500,NB-NORTHPARK,Newport North,Newport Beach,9,3,0,0,0,0,0,0
+u0038,u0038_DJ1,2025-09-17 06:00:00,Display - Retargeting,Display,1,rtg_tour_noshow,SV-CRESCENT,Crescent Village,Silicon Valley,3,1,0,0,0,0,0,0
+u0039,u0039_DJ1,2025-08-21 08:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SD-MIRABELLA,Mira Bella,San Diego,13,5,0,0,0,0,0,0
+u0040,u0040_DJ1,2025-12-05 06:00:00,Paid Search - Brand,Paid Search,1,geo_irvine_lease,IRV-PROMENADE,Promenade,Irvine,8,3,1,1,0,0,0,0
+u0041,u0041_DJ1,2025-09-13 02:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,10,4,0,0,0,0,0,0
+u0042,u0042_DJ1,2025-11-29 04:00:00,ILS - Apartments.com,ILS,1,ils_always_on,IRV-PROMENADE,Promenade,Irvine,10,3,1,1,1,0,1,0
+u0043,u0043_DJ1,2025-07-17 01:00:00,ILS - Apartments.com,ILS,1,ils_always_on,IRV-CADENCE,Cadence Park,Irvine,16,4,1,1,1,1,0,0
+u0044,u0044_DJ1,2025-08-07 01:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-WOODBURY,Woodbury Court,Irvine,2,1,0,0,0,0,0,0
+u0044,u0044_DJ2,2025-12-02 01:00:00,Paid Social - TikTok,Paid Social,1,tiktok_giveaway_q2,NB-SANJOAQUIN,San Joaquin,Newport Beach,2,1,0,0,0,0,0,0
+u0045,u0045_DJ1,2025-10-28 02:00:00,Organic Search,Organic,0,(organic),LA-PLAYAVISTA,The Villas at Playa Vista,West LA,6,2,0,0,0,0,0,0
+u0045,u0045_DJ2,2026-06-12 08:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-WOODBURY,Woodbury Court,Irvine,5,2,0,0,0,0,0,0
+u0046,u0046_DJ1,2025-06-08 00:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,SD-ALDEA,Aldea at Torrey Hills,San Diego,4,2,0,0,0,0,0,0
+u0047,u0047_DJ1,2025-06-04 01:00:00,Paid Search - Brand,Paid Search,1,geo_irvine_lease,SV-MIO,Mio,Silicon Valley,13,5,1,1,0,0,0,0
+u0048,u0048_DJ1,2026-01-30 21:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-PROMENADE,Promenade,Irvine,11,3,1,1,1,0,1,0
+u0049,u0049_DJ1,2025-08-23 02:00:00,Paid Search - Brand,Paid Search,1,nonbrand_2br_socal,SV-MIO,Mio,Silicon Valley,15,5,1,1,1,1,0,1
+u0050,u0050_DJ1,2025-10-07 22:00:00,ILS - Apartments.com,ILS,1,ils_always_on,NB-NORTHPARK,Newport North,Newport Beach,14,4,1,1,1,0,1,0
+u0051,u0051_DJ1,2025-07-24 00:00:00,Paid Search - Brand,Paid Search,1,geo_irvine_lease,IRV-CADENCE,Cadence Park,Irvine,4,2,0,0,0,0,0,0
+u0052,u0052_DJ1,2025-09-05 22:00:00,Paid Search - Non-Brand,Paid Search,1,geo_irvine_lease,NB-SANJOAQUIN,San Joaquin,Newport Beach,6,3,0,0,0,0,0,0
+u0053,u0053_DJ1,2026-02-04 08:00:00,Paid Search - Brand,Paid Search,1,geo_irvine_lease,SD-ALDEA,Aldea at Torrey Hills,San Diego,5,2,0,0,0,0,0,0
+u0054,u0054_DJ1,2025-07-21 02:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-CADENCE,Cadence Park,Irvine,11,3,1,1,1,1,0,0
+u0055,u0055_DJ1,2025-06-24 02:00:00,Organic Search,Organic,0,(organic),NB-PROMONTORY,Promontory Point,Newport Beach,15,4,1,1,1,1,0,0
+u0055,u0055_DJ2,2026-03-01 15:00:00,ILS - Apartments.com,ILS,1,ils_always_on,IRV-CADENCE,Cadence Park,Irvine,5,2,0,0,0,0,0,0
+u0056,u0056_DJ1,2025-09-08 07:00:00,ILS - Apartments.com,ILS,1,ils_always_on,NB-NORTHPARK,Newport North,Newport Beach,10,4,0,0,0,0,0,0
+u0057,u0057_DJ1,2025-07-08 04:00:00,ILS - Apartments.com,ILS,1,ils_always_on,NB-BAYVIEW,Bayview,Newport Beach,7,3,0,0,0,0,0,0
+u0058,u0058_DJ1,2025-11-12 06:00:00,Paid Search - Non-Brand,Paid Search,1,geo_irvine_lease,IRV-PROMENADE,Promenade,Irvine,7,2,1,1,1,1,0,0
+u0059,u0059_DJ1,2025-07-06 23:00:00,Paid Search - Non-Brand,Paid Search,1,nonbrand_2br_socal,NB-PROMONTORY,Promontory Point,Newport Beach,9,3,1,1,1,1,0,0
+u0060,u0060_DJ1,2025-11-07 21:00:00,Referral - Resident,Referral,0,resident_referral_500,IRV-CADENCE,Cadence Park,Irvine,7,3,0,0,0,0,0,0
+u0061,u0061_DJ1,2025-08-31 05:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,SD-ALDEA,Aldea at Torrey Hills,San Diego,9,3,1,1,1,1,0,0
+u0061,u0061_DJ2,2026-05-13 02:00:00,ILS - Apartments.com,ILS,1,ils_always_on,IRV-STONECREEK,Stonecreek,Irvine,6,2,0,0,0,0,0,0
+u0062,u0062_DJ1,2025-09-11 22:00:00,Paid Search - Brand,Paid Search,1,pmax_brand_2026,LA-PLAYAVISTA,The Villas at Playa Vista,West LA,3,1,1,1,0,0,0,0
+u0062,u0062_DJ2,2026-03-16 22:00:00,ILS - Apartments.com,ILS,1,ils_always_on,NB-SANJOAQUIN,San Joaquin,Newport Beach,10,3,1,1,1,1,0,0
+u0063,u0063_DJ1,2025-07-01 07:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,NB-PROMONTORY,Promontory Point,Newport Beach,10,4,0,0,0,0,0,0
+u0063,u0063_DJ2,2026-02-07 22:00:00,ILS - Apartments.com,ILS,1,ils_always_on,LA-PLAYAVISTA,The Villas at Playa Vista,West LA,13,5,0,0,0,0,0,0
+u0064,u0064_DJ1,2026-01-25 06:00:00,Paid Social - TikTok,Paid Social,1,meta_lookalike_renters,NB-BAYVIEW,Bayview,Newport Beach,8,3,0,0,0,0,0,0
+u0065,u0065_DJ1,2025-11-20 23:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,NB-SANJOAQUIN,San Joaquin,Newport Beach,18,5,1,1,1,1,0,1
+u0066,u0066_DJ1,2026-02-11 06:00:00,Direct,Direct,0,(direct),SD-MIRABELLA,Mira Bella,San Diego,18,5,1,1,1,1,0,1
+u0067,u0067_DJ1,2025-06-12 02:00:00,Paid Search - Brand,Paid Search,1,geo_irvine_lease,SV-CRESCENT,Crescent Village,Silicon Valley,4,2,0,0,0,0,0,0
+u0067,u0067_DJ2,2026-01-06 10:00:00,Paid Search - Brand,Paid Search,1,nonbrand_2br_socal,SD-ALDEA,Aldea at Torrey Hills,San Diego,3,1,1,1,0,0,0,0
+u0068,u0068_DJ1,2026-02-10 09:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,NB-BAYVIEW,Bayview,Newport Beach,2,1,0,0,0,0,0,0
+u0069,u0069_DJ1,2025-11-19 08:00:00,Direct,Direct,0,(direct),NB-SANJOAQUIN,San Joaquin,Newport Beach,6,2,0,0,0,0,0,0
+u0069,u0069_DJ2,2026-03-21 12:00:00,Paid Search - Brand,Paid Search,1,geo_irvine_lease,NB-BAYVIEW,Bayview,Newport Beach,7,3,0,0,0,0,0,0
+u0070,u0070_DJ1,2025-11-19 04:00:00,Paid Search - Brand,Paid Search,1,pmax_brand_2026,IRV-STONECREEK,Stonecreek,Irvine,12,3,1,1,1,1,0,0
+u0071,u0071_DJ1,2025-04-24 23:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SV-CRESCENT,Crescent Village,Silicon Valley,4,1,1,1,0,0,0,0
+u0072,u0072_DJ1,2025-09-14 02:00:00,ILS - Apartments.com,ILS,1,ils_always_on,IRV-PROMENADE,Promenade,Irvine,6,2,0,0,0,0,0,0
+u0073,u0073_DJ1,2025-05-08 06:00:00,ILS - Apartment List,ILS,1,ils_always_on,IRV-WOODBURY,Woodbury Court,Irvine,6,2,0,0,0,0,0,0
+u0073,u0073_DJ2,2026-01-12 08:00:00,ILS - Apartment List,ILS,1,ils_always_on,IRV-STONECREEK,Stonecreek,Irvine,2,1,0,0,0,0,0,0
+u0074,u0074_DJ1,2025-09-03 02:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SV-MIO,Mio,Silicon Valley,12,5,0,0,0,0,0,0
+u0074,u0074_DJ2,2026-03-28 03:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-STONECREEK,Stonecreek,Irvine,4,2,0,0,0,0,0,0
+u0075,u0075_DJ1,2025-05-20 00:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-QUAILHILL,The Village at Quail Hill,Irvine,7,2,1,1,0,0,0,0
+u0075,u0075_DJ2,2025-12-28 09:00:00,Paid Search - Brand,Paid Search,1,pmax_brand_2026,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,12,5,0,0,0,0,0,0
+u0076,u0076_DJ1,2025-06-27 06:00:00,Organic Search,Organic,0,(organic),SD-ALDEA,Aldea at Torrey Hills,San Diego,6,2,1,1,0,0,0,0
+u0077,u0077_DJ1,2025-09-05 06:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-PROMENADE,Promenade,Irvine,17,5,1,1,1,1,0,1
+u0078,u0078_DJ1,2025-06-04 23:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,SD-ALDEA,Aldea at Torrey Hills,San Diego,6,2,1,1,0,0,0,0
+u0078,u0078_DJ2,2026-01-19 00:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-QUAILHILL,The Village at Quail Hill,Irvine,12,4,1,1,1,1,0,0
+u0079,u0079_DJ1,2025-05-19 07:00:00,ILS - Apartments.com,ILS,1,ils_always_on,SD-MIRABELLA,Mira Bella,San Diego,14,5,1,1,0,0,0,0
+u0080,u0080_DJ1,2025-08-19 08:00:00,Organic Search,Organic,0,(organic),NB-BAYVIEW,Bayview,Newport Beach,10,3,1,1,1,1,0,0
+u0081,u0081_DJ1,2026-05-28 09:00:00,Paid Search - Brand,Paid Search,1,pmax_brand_2026,IRV-CADENCE,Cadence Park,Irvine,3,3,1,1,1,1,0,0
+u0082,u0082_DJ1,2026-05-17 09:00:00,Paid Social - Meta,Paid Social,1,meta_lookalike_renters,IRV-STONECREEK,Stonecreek,Irvine,3,3,1,1,1,1,0,0
+u0083,u0083_DJ1,2026-06-13 09:00:00,Paid Social - Meta,Paid Social,1,tiktok_giveaway_q2,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,3,3,1,1,1,1,0,0
+u0084,u0084_DJ1,2026-06-07 09:00:00,Paid Social - TikTok,Paid Social,1,tiktok_giveaway_q2,IRV-QUAILHILL,The Village at Quail Hill,Irvine,3,3,1,1,1,1,0,0
+u0085,u0085_DJ1,2026-05-05 09:00:00,ILS - Zillow Rentals,ILS,1,ils_always_on,IRV-LOSOLIVOS,Los Olivos at Irvine Spectrum,Irvine,3,3,1,1,1,1,0,0
